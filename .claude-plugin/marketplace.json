@@ -17,6 +17,16 @@
       "license": "MIT",
       "category": "productivity",
       "keywords": ["prompt-cache", "statusline", "desktop"]
+    },
+    {
+      "name": "wrap-up",
+      "source": { "source": "github", "repo": "Miguel-Barroso/claude-wrap-up" },
+      "description": "End a session on purpose: consolidate what it learned into current-state notes, then clean up only what it left behind — leftover watchers, schedules, temp files — and report what is still open. Lives in its own repo: https://github.com/Miguel-Barroso/claude-wrap-up",
+      "author": { "name": "Miguel Barroso" },
+      "homepage": "https://github.com/Miguel-Barroso/claude-wrap-up",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["memory", "housekeeping", "session", "cleanup", "context"]
     }
   ]
 }
