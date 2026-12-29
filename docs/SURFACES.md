@@ -64,7 +64,7 @@ What it says, and where every word comes from:
 - **`just now` / `47 min ago`** is how long since that response, refreshed
   once a minute while the session idles.
 - **`session 12 hot 1 partial 2 cold`** is this session's tally, the counts
-  `warmline audit` gives the session afterwards.
+  `warmline audit` gives the session afterward.
 - **`[Hide]`** hides it for the rest of the session.
 
 What it deliberately does not say is whether the prefix is warm *now*. The
