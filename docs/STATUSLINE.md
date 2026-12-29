@@ -105,13 +105,13 @@ session is exactly the one whose cache is in danger. A line that last painted
 last painted `37m` is a lie that gets worse the longer you look away.
 
 It also costs nothing to keep correct: the text doesn't change as the deadline
-approaches, only its colour, so no field shifts width and no digit ticks in
+approaches, only its color, so no field shifts width and no digit ticks in
 your peripheral vision all day.
 
 ## The TTL badge
 
 `5m` appears next to the verdict only on the 5-minute TTL. The 1-hour bucket
-is the norm for a subscription's main conversation and goes unlabelled, because
+is the norm for a subscription's main conversation and goes unlabeled, because
 a field that reads the same thing for three months stops being read.
 
 The short bucket is worth a badge because it silently invalidates the mental
@@ -136,7 +136,7 @@ yellow from birth — a warning that is always on is not a warning. Half a TTL
 is deliberately generous rather than proportional (25% of five minutes would be
 75 seconds): the line only repaints on a timer tick, so the window has to be
 wide enough to contain more than one, or the warning can be missed entirely.
-An unrecognised `ttl` string is left uncapped rather than guessed at, since
+An unrecognized `ttl` string is left uncapped rather than guessed at, since
 assuming a short TTL would paint most of a long one yellow.
 
 ## Staying current while idle

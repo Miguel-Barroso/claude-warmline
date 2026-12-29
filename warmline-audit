@@ -159,7 +159,7 @@ PREMIUM_X = {"1h": RATIO_W1H - RATIO_READ, "5m": RATIO_W5M - RATIO_READ}
 PREMIUM_DEFAULT = PREMIUM_X["1h"]
 # last-resort input price, used only when Claude Code's own cost accounting
 # can't be read: $3/MTok is the Sonnet tier, the price the docs' examples
-# use. Always labelled "assumed" when it is what got used.
+# use. Always labeled "assumed" when it is what got used.
 PRICE_IN_DEFAULT = 3.0
 PRICE_OUT_RATIO = RATIO_OUT
 # a derived price outside this range means the arithmetic found something

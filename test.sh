@@ -152,7 +152,7 @@ else
   echo "FAIL past-expiry: $out"; fail=$((fail + 1))
 fi
 
-# Approaching expiry is a colour change and nothing else: byte-identical text,
+# Approaching expiry is a color change and nothing else: byte-identical text,
 # so no field shifts width as the deadline nears.
 warn=$(printf '%s' "$(mkpayload r4 "$(pc 9 1h)")" | env -u WARMLINE_NO_COLOR ./statusline.py)
 calm=$(printf '%s' "$(mkpayload r5 "$(pc 40 1h)")" | env -u WARMLINE_NO_COLOR ./statusline.py)
@@ -164,7 +164,7 @@ else
 fi
 
 # The 5m bucket is badged because it invalidates the mental model built on the
-# 1h default; the 1h case stays unlabelled. Its warning window scales with the
+# 1h default; the 1h case stays unlabeled. Its warning window scales with the
 # TTL, so a 4-minute-old 5m cache is not permanently yellow.
 five=$(printf '%s' "$(mkpayload r6 "$(pc 4 5m)")" | env -u WARMLINE_NO_COLOR ./statusline.py)
 fivewarn=$(printf '%s' "$(mkpayload r7 "$(pc 2 5m)")" | env -u WARMLINE_NO_COLOR ./statusline.py)
@@ -177,7 +177,7 @@ else
 fi
 
 # Pin the warning window itself, on both sides of each boundary: 15 minutes of
-# an hour, 2.5 of five, and an unrecognised ttl left uncapped at 15. The 5m cap
+# an hour, 2.5 of five, and an unrecognized ttl left uncapped at 15. The 5m cap
 # is what stops a flat 15 minutes from painting a 5-minute cache yellow for its
 # whole life; the shape of that rule should not drift unnoticed.
 colour() { # minutes_left  ttl -> GREEN | YELLOW

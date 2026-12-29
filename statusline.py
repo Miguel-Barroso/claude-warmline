@@ -15,11 +15,11 @@ between turns. Claude Code owns the truth; this script owns the display.
                   (recache_tokens_if_cold), and the wall-clock time is when
                   the TTL runs out. Absolute, not a countdown, so a line
                   frozen on screen for hours still reads truthfully. Yellow
-                  within EXPIRY_WARN_MIN of the expiry -- same text, colour
+                  within EXPIRY_WARN_MIN of the expiry -- same text, color
                   only, so nothing shifts width as the moment nears
   cache HOT 5m    as above, on the 5-minute TTL. The badge appears only for
                   the short bucket: usage credits, an API key, a cloud
-                  provider. The 1-hour case is the norm and goes unlabelled,
+                  provider. The 1-hour case is the norm and goes unlabeled,
                   because a field that never changes is not worth reading
   cache COLD      the prefix is outside its TTL; the next turn re-caches it
   cache off       caching_observed is false -- prompt caching is off, or this
@@ -115,7 +115,7 @@ import sys
 import time
 
 # how close to expiry the HOT verdict turns yellow. Capped at half the TTL,
-# so the 5-minute bucket doesn't spend its whole life in warning colours.
+# so the 5-minute bucket doesn't spend its whole life in warning colors.
 EXPIRY_WARN_MIN = 15
 TTL_MINUTES = {"5m": 5.0, "1h": 60.0}
 
@@ -414,7 +414,7 @@ def cache_field(prompt_cache, now):
         return "cache COLD", RED
 
     # yellow for the final EXPIRY_WARN_MIN, but never for more than half the
-    # TTL: 15 minutes of an hour, 2.5 of five. An unrecognised ttl string is
+    # TTL: 15 minutes of an hour, 2.5 of five. An unrecognized ttl string is
     # left uncapped rather than guessed at, since assuming a short TTL would
     # paint most of a long one yellow.
     ttl_min = TTL_MINUTES.get(ttl)

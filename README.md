@@ -132,7 +132,7 @@ Opus 5 | claude-warmline | ctx 64% (127k) | cache HOT (127k, cold ~11:58) | 5h 7
 |---|---|
 | `ctx 64% (127k)` | context-window utilization — yellow within 10k tokens of the threshold auto-compaction actually fires at (`window - 33000`) |
 | `cache HOT (127k, cold ~11:58)` | the cached prefix is warm, a rebuild would re-cache 127k tokens, and it leaves its TTL at the time shown; yellow within 15 minutes of it |
-| `cache HOT 5m` | as above, on the 5-minute TTL — usage credits, an API key, a cloud provider. The 1-hour case is the norm and goes unlabelled |
+| `cache HOT 5m` | as above, on the 5-minute TTL — usage credits, an API key, a cloud provider. The 1-hour case is the norm and goes unlabeled |
 | `5h 78%` / `7d 91%` | the plan window nearest its cap, hidden below 50%, with its reset time once it turns yellow. Absent on API keys and cloud providers, which have no plan window |
 | `cache COLD` | the prefix is outside its TTL; the next turn re-caches it |
 | `cache off` | prompt caching is off, or this provider or gateway never reports cache tokens. Nothing here will warm up |

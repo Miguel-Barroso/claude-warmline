@@ -1435,7 +1435,7 @@ afk_quote() { # a path, shell-quoted only when it needs it
 
 # settings.json: the UserPromptSubmit hook that makes a bare `afk` work and ends
 # AFK when you're back, and an allow rule so a ping never stalls on a
-# permission prompt nobody is there to answer. Ours is recognised by shape, so
+# permission prompt nobody is there to answer. Ours is recognized by shape, so
 # a path that moved (a reinstall elsewhere) is replaced rather than doubled.
 afk_settings() { # wire|unwire [wl]
   AFK_OP="$1" WL="${2:-}" WLQ="$(afk_quote "${2:-}")" python3 - "$SETTINGS" <<'PY'
